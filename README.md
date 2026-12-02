@@ -8,7 +8,7 @@
 | 도구 | 방침 | 어디서 도는가 |
 |---|---|---|
 | **DSU Toolkit for Ara** — 학칙·요람 근거로 답하는 챗봇 「아라」 | [ara-privacy.md](ara-privacy.md) | `*.dongseo.ac.kr` |
-| **DSU Toolkit for 그룹웨어** — 메일 요약·화면 다듬기 | *(준비 중)* | `gdsu.dongseo.ac.kr` |
+| **DSU Toolkit for 그룹웨어** — 메일 요약·화면 다듬기 | [groupware-privacy.md](groupware-privacy.md) | `gdsu.dongseo.ac.kr` |
 
 ## 두 도구에 공통으로 적용되는 것
 
